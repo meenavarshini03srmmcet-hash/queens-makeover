@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: #fff0f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.cart-container {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    width: 420px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.cart-container h2 {
+    color: #800040;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    background: #fff5f8;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 12px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr auto;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.item-name {
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.qty-box button {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: none;
+    background: #ff69b4;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.qty-box span {
+    font-weight: bold;
+    min-width: 20px;
+    text-align: center;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #ff1493;
+}
+
+.remove-btn {
+    background: #ff4d6d;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.remove-btn:hover {
+    background: #d90429;
+}
+
+#total {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.checkout-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 40px;
+    background: linear-gradient(135deg, #ff69b4, #ff1493);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.checkout-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(255, 20, 147, 0.4);
+}
+
+.empty {
+    color: #888;
+    font-size: 16px;
+    margin: 20px 0;
+}

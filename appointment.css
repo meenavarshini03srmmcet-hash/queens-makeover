@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe4e1, #ffb6c1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ✅ Wrapper to stack message + card */
+.page-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ✅ Success / Error message */
+.success-message {
+    display: none;
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 15px;
+    padding: 12px 18px;
+    text-align: center;
+    background: #eafff3;
+    color: #0a7d3a;
+    border: 1px solid #7bdcb5;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.success-message.show {
+    display: block;
+}
+
+.success-message.error {
+    background: #ffecec;
+    color: #b00020;
+    border-color: #f5a3a3;
+}
+
+/* Booking card */
+.booking-container {
+    background: #fff;
+    padding: 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.booking-container h2 {
+    text-align: center;
+    color: #800040;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+label {
+    margin-top: 15px;
+    display: block;
+    font-weight: 500;
+}
+
+select,
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background: #ff69b4;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff1493;
+}
+
+a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #ff1493;
+    font-weight: bold;
+    margin-top: 10px;
+}

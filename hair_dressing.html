@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eye Makeup | Queens Makeover</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="bridal_makeup.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<a href="cart.html" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+
+<section class="bridal-section">
+    <h1>💇 Hair Dressing</h1>
+    <p class="subtitle">Your hair, your crown, your story. ✨</p>
+
+    <div class="package-container">
+
+        <div class="package-card">
+    <img src="straightcut.jpg" alt="Hair Styling">
+    <h3>Straight Cut</h3>
+    <p>Simple & elegant style</p>
+    <span class="price">500</span>
+    <button class="cart-btn" onclick="addToCart('Straight Cut',500)">Add to Cart</button>
+</div>
+
+<div class="package-card">
+    <img src="ucut.jpg" alt="Bridal Hair Dressing">
+    <h3>U CUT</h3>
+    <p>Perfect U-shaped hair!</p>
+    <span class="price">₹1000</span>
+    <button class="cart-btn" onclick="addToCart('U CUT',1000)">Add to Cart</button>
+</div>
+
+<div class="package-card">
+    <img src="vcut.jpg" alt="Bridal Hair Dressing">
+    <h3>V CUT</h3>
+    <p>Perfect V-shaped hair!</p>
+    <span class="price">₹1200</span>
+    <button class="cart-btn" onclick="addToCart('V CUT',1200)">Add to Cart</button>
+</div>
+<div class="package-card">
+    <img src="layercut.jpg" alt="Bridal Hair Dressing">
+    <h3>Layer CUT</h3>
+    <p>Perfect one by one layers!</p>
+    <span class="price">₹2500</span>
+    <button class="cart-btn" onclick="addToCart('Layer CUT',2500)">Add to Cart</button>
+</div>
+<div class="package-card">
+    <img src="feathercut.jpg" alt="Bridal Hair Dressing">
+    <h3>Feather CUT</h3>
+    <p>Perfect butterfly type hair!</p>
+    <span class="price">₹3000</span>
+    <button class="cart-btn" onclick="addToCart('Feather CUT',3000)">Add to Cart</button>
+</div>
+<div class="package-card">
+    <img src="haircolor.jpg" alt="Bridal Hair Dressing">
+    <h3>Hair Colouring</h3>
+    <p>Perfect Coloured hair!</p>
+    <span class="price">₹5000</span>
+    <button class="cart-btn" onclick="addToCart('Hair Colouring',5000)">Add to Cart</button>
+</div>
+<div class="package-card">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1" alt="Bridal Hair Dressing">
+    <h3>Hair Oil Massage</h3>
+    <p>Perfect Oil-free hair!</p>
+    <span class="price">₹4500</span>
+    <button class="cart-btn" onclick="addToCart('Hair Oil Massage',4500)">Add to Cart</button>
+</div>
+    </div>
+
+    
+</section>
+<div class="book-btn-wrapper">
+        <a href="appointment.php" class="book-btn">Book Hair Dressing</a>
+    </div>
+<div id="cart-message" class="cart-message"></div>
+
+<script src="cart.js"></script>
+</body>
+</html>

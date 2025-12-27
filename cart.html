@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Your Cart | Queens Makeover</title>
+<link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<div class="cart-container">
+    <h2>Your Cart 🛒</h2>
+
+    <div id="cart-items"></div>
+
+    <h3 id="total"></h3>
+
+    <a href="checkout.php" class="checkout-btn">Proceed to Checkout</a>
+</div>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let container = document.getElementById("cart-items");
+let total = 0;
+
+/* ✅ FIX OLD CART DATA */
+cart = cart.map(item => ({
+    name: item.name,
+    price: Number(item.price),
+    qty: item.qty ? Number(item.qty) : 1
+}));
+
+localStorage.setItem("cart", JSON.stringify(cart));
+
+function renderCart() {
+    container.innerHTML = "";
+    total = 0;
+
+    if (cart.length === 0) {
+        container.innerHTML = "<p class='empty'>Your cart is empty 😢</p>";
+        document.getElementById("total").innerText = "";
+        return;
+    }
+
+    cart.forEach((item, index) => {
+        let itemTotal = item.price * item.qty;
+        total += itemTotal;
+
+        container.innerHTML += `
+        <div class="cart-item">
+            <span class="item-name">${item.name}</span>
+
+            <div class="qty-box">
+                <button onclick="changeQty(${index}, -1)">−</button>
+                <span>${item.qty}</span>
+                <button onclick="changeQty(${index}, 1)">+</button>
+            </div>
+
+            <span class="item-price">₹${itemTotal}</span>
+
+            <button class="remove-btn" onclick="removeItem(${index})">✖</button>
+        </div>`;
+    });
+
+    document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+function changeQty(index, change) {
+    cart[index].qty += change;
+
+    if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    renderCart();
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    renderCart();
+}
+
+renderCart();
+</script>
+
+</body>
+</html>

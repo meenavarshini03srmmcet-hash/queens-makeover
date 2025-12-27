@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: #ffb6c1;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #800040;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #800040;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 12px 30px;
+    background: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #ff1493;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #800040;
+    margin-bottom: 15px;
+}
+
+/* SERVICES */
+.services {
+    background: #fff0f5;
+    padding: 60px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+    color: #800040;
+    margin-bottom: 15px;
+}
+
+.services p {
+    margin-bottom: 40px;
+    color: #800040;
+    font-size: 20px;
+}
+
+.service-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;                     /* ✅ CLEAN GAP */
+    justify-items: center;
+}
+
+/* remove link style */
+.service-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 🔒 LOCKED CARD SIZE */
+.service-card {
+    background: white;
+    width: 260px;
+    height: 150px;
+
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;                 /* ✅ THIS IS THE KEY FIX */
+
+    font-size: 18px;
+    font-weight: 600;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+/* hover effect */
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+/* click here text */
+.click-text {
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #555;
+}
+
+
+
+
+
+/* CONTACT */
+.contact {
+    padding: 60px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #800040;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    align-items: center;
+}
+
+.contact-details {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.contact-details a {
+    color: #ff1493;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.holiday {
+    color: red;
+    font-weight: bold;
+}
+
+.map iframe {
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+footer {
+    background: #ffb6c1;
+    text-align: center;
+    padding: 20px;
+    color: #800040;
+}
+.login-btn {
+    padding: 8px 18px;
+    background: #ff69b4;
+    color: white !important;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background: #ff1493;
+}.admin-btn {
+    padding: 8px 18px;
+    background: #6a1b9a;
+    color: white !important;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.admin-btn:hover {
+    background: #4a148c;
+}
+.error-text {
+    color: #ff2d55;
+    font-size: 14px;
+    margin-top: 8px;
+    text-align: center;
+}
+.cart-icon {
+    position: center;
+    top: 14px;
+    right: 25px;
+    background: #ff69b4;
+    color: white;
+    padding: 12px 12px;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-decoration: none;
+    font-size: 16px;
+    z-index: 9999;
+}
+
+#cart-count {
+    background: #ffffff;
+    color: rgb(202, 39, 121);
+    padding: 2px 8px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 5px;
+}
+.cart-icon:hover {
+    background: #ff1493;
+}
+
+
+
